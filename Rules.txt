@@ -1,0 +1,43 @@
+Highest - 
+
+IF sleep_hours IS lowest AND study_hours IS highest THEN stress IS highest
+IF overwhelmed IS highest AND anxiety IS highest THEN stress IS highest
+IF workload IS highest AND breaks IS lowest THEN stress IS highest
+IF time_management IS lowest AND anxiety IS highest THEN stress IS highest
+IF exercise IS lowest AND social IS lowest THEN stress IS highest
+
+
+High - 
+
+IF sleep_hours IS low AND study_hours IS high THEN stress IS high
+IF exercise IS low AND social IS low THEN stress IS high
+IF overwhelmed IS high AND workload IS high THEN stress IS high
+IF anxiety IS high AND time_management IS low THEN stress IS high
+IF breaks IS low AND workload IS high THEN stress IS high
+
+
+Moderate -
+
+IF sleep_hours IS moderate AND study_hours IS moderate THEN stress IS moderate
+IF exercise IS moderate AND social IS moderate THEN stress IS moderate
+IF workload IS moderate AND overwhelmed IS moderate THEN stress IS moderate
+IF anxiety IS moderate AND time_management IS moderate THEN stress IS moderate
+IF breaks IS moderate AND workload IS moderate THEN stress IS moderate
+
+
+Low -
+
+IF sleep_hours IS high AND study_hours IS low THEN stress IS low
+IF exercise IS high AND social IS high THEN stress IS low
+IF workload IS low AND overwhelmed IS low THEN stress IS low
+IF anxiety IS low AND time_management IS high THEN stress IS low
+IF breaks IS high AND workload IS low THEN stress IS low
+
+
+Lowest - 
+
+IF sleep_hours IS highest AND study_hours IS lowest THEN stress IS lowest
+IF exercise IS highest AND social IS highest THEN stress IS lowest
+IF workload IS lowest AND overwhelmed IS lowest THEN stress IS lowest
+IF anxiety IS lowest AND time_management IS highest THEN stress IS lowest
+IF breaks IS highest AND workload IS lowest THEN stress IS lowest

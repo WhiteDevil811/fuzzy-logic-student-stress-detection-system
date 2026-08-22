@@ -1,0 +1,90 @@
+Timestamp	
+The date and time
+
+What is your current level of study ?
+
+1. Bachelor's Degree - Medium
+2. Diploma - Low
+3. Master's Degree - High
+4. PhD - Very High
+5. School - Very Low
+
+How many hours do you study per day?	
+
+1. 1 - 2 hours - Low
+2. 3 - 4 hours - Medium
+3. 5 - 6 hours  - High
+4. Less than 1 hour - Very Low
+5. More than 6 hours - Very High
+
+How many hours do you sleep on average per night?	
+
+1. 1 - 2 hours - High
+2. 3 - 4 hours - Medium
+3. 5 - 6 hours - Low
+4. Less than 1 hour - Very High
+5. More than 6 hours - Very Low
+
+How often do you engage in physical exercise per week?	
+
+1. 1 - 2 times - High
+2. 3 - 4 times - Medium
+3. 5 - 6 times - Low
+4. Daily - Very Low
+5. Never - Very High
+
+On average, how many hours per day do you spend on social interactions (online or in person) ? 	
+
+1. 1 - 2 Hour - Medium
+2. 3 - 4 Hour - Low
+3. Less than 1 Hour - High
+4. More than 4 Hour - Very Low
+5. None - Very High
+
+How would you rate your academic workload ?	
+
+1. 1 - Very Low
+2. 2 - Low
+3. 3 - Medium
+4. 4 - High
+5. 5 - Very High
+
+How frequently do you feel overwhelmed by your responsibilities ?	
+
+1. Always - Very High
+2. Never - Very Low
+3. Often - High
+4. Rarely - Low
+5. Sometimes - Medium
+
+How often do you feel anxious or worried about school or life in general?	
+
+1. Always - Very High
+2. Never - Very Low
+3. Often - High
+4. Rarely - Low
+5. Sometimes - Medium
+
+How would you describe your ability to manage time effectively ?	
+
+1. 1 - Very High
+2. 2 - High
+3. 3 - Medium
+4. 4 - Low
+5. 5 - Very Low
+
+How often do you take breaks to relax or do something you enjoy ?	
+
+1. 1 - Very High
+2. 2 - High
+3. 3 - Medium
+4. 4 - Low
+5. 5 - Very Low
+
+In the past week, how would you describe your overall stress level ?
+
+1. 1 - Very Low
+2. 2 - Low
+3. 3 - Medium
+4. 4 - High
+5. 5 - Very High
